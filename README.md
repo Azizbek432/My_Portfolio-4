@@ -1,16 +1,43 @@
-# React + Vite
+# 🚀 Portfolio Website v4.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</p>
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🇺🇿 Loyiha haqida (O'zbek tilida)
+Bu mening **React.js** yordamida yaratilgan 4-versiyadagi shaxsiy portfoliom. Loyihada zamonaviy veb-texnologiyalar va foydalanuvchi tajribasiga (UX) asosiy urg'u berilgan. 
 
-## React Compiler
+* **Texnologiyalar:** React.js, JavaScript (ES6+), CSS3, HTML5
+* **Asosiy loyihalar:** Minecraft Clone (Python), AI Assistant, Telegram Botlar.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🇺🇸 About The Project (In English)
+This is the **4th iteration** of my personal portfolio, engineered with **React.js**. The project prioritizes modern web standards, sleek UI/UX design, and high-performance responsiveness.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Tech Stack:** React.js, JavaScript (ES6+), CSS3, HTML5
+* **Key Projects:**
+    * **Minecraft Clone:** A voxel-based world built using Python.
+    * **AI Assistant:** An intelligent conversational interface.
+    * **Telegram Bots:** A suite of productivity tools (*StudyMate, DevHelper, To-do, Quiz*).
+
+---
+
+### 🛠 Tech Stack Details
+| Technology | Usage |
+| :--- | :--- |
+| **React.js** | Library for building the user interface |
+| **JavaScript** | Core logic and functionality |
+| **CSS3 / HTML5** | Styling and semantic structure |
+| **Python** | Used for backend and standalone projects |
+
+---
+
+### 📬 Contact Me
+- **GitHub:** [@username](https://github.com/yourusername)
+- **Telegram:** [@yourlink](https://t.me/yourusername)
