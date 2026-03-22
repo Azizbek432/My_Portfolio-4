@@ -9,7 +9,7 @@
 
 ---
 
-### 🇺🇿 Loyiha haqida (O'zbek tilida)
+### 🇺🇿 Loyiha haqida 
 Bu mening **React.js** yordamida yaratilgan 4-versiyadagi shaxsiy portfoliom. Loyihada zamonaviy veb-texnologiyalar va foydalanuvchi tajribasiga (UX) asosiy urg'u berilgan. 
 
 * **Texnologiyalar:** React.js, JavaScript (ES6+), CSS3, HTML5
@@ -17,7 +17,7 @@ Bu mening **React.js** yordamida yaratilgan 4-versiyadagi shaxsiy portfoliom. Lo
 
 ---
 
-### 🇺🇸 About The Project (In English)
+### 🇺🇸 About The Project
 This is the **4th iteration** of my personal portfolio, engineered with **React.js**. The project prioritizes modern web standards, sleek UI/UX design, and high-performance responsiveness.
 
 * **Tech Stack:** React.js, JavaScript (ES6+), CSS3, HTML5
@@ -39,5 +39,5 @@ This is the **4th iteration** of my personal portfolio, engineered with **React.
 ---
 
 ### 📬 Contact Me
-- **GitHub:** [@username](https://github.com/yourusername)
-- **Telegram:** [@yourlink](https://t.me/yourusername)
+- **GitHub:** [@Azizbek432](https://github.com/Azizbek432)
+- **Telegram:** [@@Azizbek_Abdullayev09](https://t.me/Azizbek_Abdullayev09)
