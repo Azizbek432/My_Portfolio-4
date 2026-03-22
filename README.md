@@ -40,4 +40,4 @@ This is the **4th iteration** of my personal portfolio, engineered with **React.
 
 ### 📬 Contact Me
 - **GitHub:** [@Azizbek432](https://github.com/Azizbek432)
-- **Telegram:** [@@Azizbek_Abdullayev09](https://t.me/Azizbek_Abdullayev09)
+- **Telegram:** [@Azizbek_Abdullayev09](https://t.me/Azizbek_Abdullayev09)
