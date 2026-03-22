@@ -1,0 +1,25 @@
+.footer-container {
+    padding: 30px;
+    text-align: center;
+    background: #1c1b1b;
+    color: white;
+    margin-top: 20px;
+}
+
+.footer-social-links {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.footer-social-links a {
+    color: white;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.footer-social-links a:hover {
+    color: #38bdf8; 
+    transform: translateY(-3px);
+}

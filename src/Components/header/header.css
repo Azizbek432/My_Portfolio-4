@@ -1,0 +1,63 @@
+.header {
+  padding: 20px;
+  text-align: center;
+  color: black;
+  background: #1c1b1b;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo-box {
+  background: #38bdf8;
+  color: #111;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 4px;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+}
+
+.user-title h1 {
+  margin: 0;
+  font-size: 24px;
+  color: white;
+}
+
+.user-title p {
+  color: white;
+}
+
+.user-photo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  object-fit: cover;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-link {
+  background-color: #38bdf8;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #111;
+}

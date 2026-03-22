@@ -1,0 +1,20 @@
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.project-box {
+  background-color: #f3f4f6;
+  padding: 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: 1px solid #e5e7eb;
+  color: #1f2937;
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  background-color: #e5e7eb;
+}
